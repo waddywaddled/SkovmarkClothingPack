@@ -1,0 +1,74 @@
+GenericEntity : "{93690AE7A4BAD926}Prefabs/Characters/Core/Vest_Base.et" {
+ ID "50D8C49B3558F152"
+ components {
+  ClothNodeStorageComponent "{ADF82BE4EC9E23DD}" {
+   Attributes SCR_ItemAttributeCollection "{E40F29E01B987D28}" {
+    ItemDisplayName UIInfo "{1DC5EB6CCB3FCDBA}" {
+     Name "Oppakningssystem M/56 (Officer)"
+     Description "Skovmark army load-bearing webbing"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{602E393844F312FE}" {
+     Weight 1
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 3000
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{9B3DA3C390F48C0C}" {
+      CameraDistanceToItem 4
+      CameraOffset 0 0.05 0
+      FOV 10
+      PreviewWornModel 1
+     }
+    }
+    m_Size SLOT_2x2
+   }
+   StoragePurpose 0x40 0x1
+   Priority 10
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 3300
+   MaxItemSize 15 15 15
+  }
+  MeshObject "{5312D798A817A294}" {
+   Object "{E1DF37B106B012A6}Assets/Characters/Vests/SKV_Belts_01/SKV_Belts_01_item.xob"
+  }
+  RigidBody "{5312D798AF7A9E28}" {
+   Mass 1
+   ModelGeometry 1
+  }
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   Slots {
+    LoadoutSlotInfo FrontPouchL {
+    }
+    LoadoutSlotInfo FrontPouchR {
+    }
+    LoadoutSlotInfo RiflePouchL {
+    }
+    LoadoutSlotInfo RiflePouchR {
+    }
+    LoadoutSlotInfo RiflePouchR2 {
+    }
+    LoadoutSlotInfo SMGPouch {
+    }
+    LoadoutSlotInfo SMGPouch2 {
+    }
+    LoadoutSlotInfo PistolPouch {
+    }
+    LoadoutSlotInfo MGPouches {
+    }
+    LoadoutSlotInfo Canteen {
+    }
+    LoadoutSlotInfo Bayonet {
+    }
+    LoadoutSlotInfo Buttpack {
+    }
+    LoadoutSlotInfo Radio {
+    }
+   }
+   WornModel "{0EB583EEDCB26359}Assets/Characters/Vests/SKV_Belts_01/SKV_Belts_01.xob"
+   ItemModel "{E1DF37B106B012A6}Assets/Characters/Vests/SKV_Belts_01/SKV_Belts_01_item.xob"
+   DepthLeft 0.06
+   DepthRight 0.06
+  }
+ }
+}

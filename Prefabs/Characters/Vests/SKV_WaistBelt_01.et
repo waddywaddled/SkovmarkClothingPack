@@ -1,0 +1,46 @@
+GenericEntity : "{93690AE7A4BAD926}Prefabs/Characters/Core/Vest_Base.et" {
+ ID "A7BE3B16339E6A7C"
+ components {
+  ClothNodeStorageComponent "{ADF82BE4EC9E23DD}" {
+   Attributes SCR_ItemAttributeCollection "{E40F29E01B987D28}" {
+    ItemDisplayName UIInfo "{1DC5EB6CCB3FCDBA}" {
+     Name "Livrem M/56"
+     Description "Brown leather waist belt"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{602E393844F312FE}" {
+     Weight 0.4
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 800
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{9B3DA3C390F48C0C}" {
+      CameraDistanceToItem 4
+      CameraOffset 0 0.05 0
+      FOV 10
+      PreviewWornModel 1
+     }
+    }
+    m_Size SLOT_2x2
+   }
+   StoragePurpose 0x40 0x1
+   Priority 10
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 300
+   MaxItemSize 15 15 15
+  }
+  MeshObject "{5312D798A817A294}" {
+   Object "{31F07C397F3FE57D}Assets/Characters/Vests/SKV_WaistBelt_01/SKV_WaistBelt_01_item.xob"
+  }
+  RigidBody "{5312D798AF7A9E28}" {
+   Mass 1
+   ModelGeometry 1
+  }
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   WornModel "{19348D90481BB1B9}Assets/Characters/Vests/SKV_WaistBelt_01/SKV_WaistBelt_01.xob"
+   ItemModel "{31F07C397F3FE57D}Assets/Characters/Vests/SKV_WaistBelt_01/SKV_WaistBelt_01_item.xob"
+   DepthLeft 0.06
+   DepthRight 0.06
+  }
+ }
+}

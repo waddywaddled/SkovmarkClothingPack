@@ -1,0 +1,48 @@
+GameEntity : "{EC0071079B219026}Prefabs/Characters/Core/Headgear_Helmet_Base.et" {
+ ID "5112706CD4157AC7"
+ components {
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{F74B61E8BE252BEB}Assets/Characters/Headgear/SKV_Helmet_01/SKV_Helmet_01_item.xob"
+  }
+  SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
+    ItemDisplayName UIInfo "{AAC4F1E3FF9833BD}" {
+     Name "Stålhjelm M/56"
+     Description "Skovmark army steel helmet"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{52C8D6029109345E}" {
+     Weight 1.3
+     SizeSetupStrategy Manual
+     ItemVolume 2500
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52D2D35767351900}" {
+      CameraDistanceToItem 1.4
+     }
+    }
+   }
+  }
+  SCR_SoundDataComponent "{5B18D20B1F8073E0}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D20930D9E274}" {
+     m_sSoundProject "{0737072109E39224}Sounds/Items/_SharedData/Drop/Items_Drop_Helmet.acp"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   WornModel "{2E9F4F94B2BEA8E7}Assets/Characters/Headgear/SKV_Helmet_01/SKV_Helmet_01.xob"
+   ItemModel "{F74B61E8BE252BEB}Assets/Characters/Headgear/SKV_Helmet_01/SKV_Helmet_01_item.xob"
+   PhysicsOnWearEnabled 1
+   AnimateCollidersOnWear 1
+  }
+  ActionsManagerComponent "{5112706CD4157AC9}" {
+   ActionContexts {
+    UserActionContext "{5112706CD4157AF3}" {
+     Position PointInfo "{5112706CD4157AF0}" {
+      Offset 0 0.07 0
+     }
+    }
+   }
+  }
+ }
+}

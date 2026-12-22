@@ -1,0 +1,38 @@
+GenericEntity : "{09D6A1C9543E4A95}Prefabs/Items/Core/Backpack_Base.et" {
+ ID "511E9C6ADE70F798"
+ components {
+  MeshObject "{511E9C6ADE70F7BD}" {
+   Object "{6896B05400C8167A}Assets/Characters/Backpacks/SKV_Backpack_01/SKV_Backpack_01_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03A40528FA}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB039E9715D1}" {
+    ItemDisplayName UIInfo "{1C812ACC667E8D8F}" {
+     Name "Paksæk M/60"
+     Description "Skovmark army field pack"
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52BCBDD2B54658EC}" {
+      CameraDistanceToItem 4
+      FOV 10
+      PreviewModel "{422F73D9330E0AF8}Assets/Characters/Backpacks/SKV_Backpack_01/SKV_Backpack_01.xob"
+     }
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{511E9C6ADE70F7BB}" {
+   WornModel "{422F73D9330E0AF8}Assets/Characters/Backpacks/SKV_Backpack_01/SKV_Backpack_01.xob"
+   ItemModel "{6896B05400C8167A}Assets/Characters/Backpacks/SKV_Backpack_01/SKV_Backpack_01_item.xob"
+   SoundInt 810
+  }
+  ActionsManagerComponent "{511E9C6ADE70F786}" {
+   ActionContexts {
+    UserActionContext "{511E9C6ADE70F788}" {
+     Position PointInfo "{511E9C6ADE70F78D}" {
+      Offset 0 0.1 0
+     }
+     Radius 1
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "50E0B40D7407B664"
+ components {
+  MeshObject "{51EE72201CEF8651}" {
+   Object "{96466C23059D0084}Assets/Characters/Vests/SKV_FrontPouch_R_01/SKV_FrontPouch_R_01_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "Ammo Pouch (right)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.2
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 500
+    }
+   }
+   Priority 30
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 1000
+   MaxItemSize 15 15 15
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{3C6FDD6479CFD932}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   WornModel "{E37218383CD76415}Assets/Characters/Vests/SKV_FrontPouch_R_01/SKV_FrontPouch_R_01.xob"
+   ItemModel "{96466C23059D0084}Assets/Characters/Vests/SKV_FrontPouch_R_01/SKV_FrontPouch_R_01_item.xob"
+  }
+ }
+}

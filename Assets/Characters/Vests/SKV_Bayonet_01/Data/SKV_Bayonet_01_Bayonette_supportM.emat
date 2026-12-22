@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{0B35BFAF1276DA57}Assets/Characters/Vests/SKV_Bayonet_01/Data/SKV_Bayonet_01_Bayonette_supportM_BCR.edds"
+ NMOMap "{F005880656B80330}Assets/Characters/Vests/SKV_Bayonet_01/Data/SKV_Bayonet_01_Bayonette_supportM_NMO.edds"
+}

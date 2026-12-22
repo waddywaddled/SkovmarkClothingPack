@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{AA0CE76FBAE015E2}Assets/Characters/Uniforms/SKV_SmokeTop_01/Data/SKV_SmokeTop_01_BCR.edds"
+ NMOMap "{92D45CFD6397477C}Assets/Characters/Uniforms/SKV_SmokeTop_01/Data/SKV_SmokeTop_01_NMO.edds"
+}

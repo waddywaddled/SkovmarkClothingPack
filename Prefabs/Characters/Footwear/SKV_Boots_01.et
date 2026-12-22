@@ -1,0 +1,49 @@
+GenericEntity : "{80C8C9227D2C7CF5}Prefabs/Characters/Core/Footwear_Base.et" {
+ ID "5244C46FA7C5E08C"
+ components {
+  SKV_ClothingItemInventoryComponent "{5244C46AD695742D}" {
+   Attributes SCR_ItemAttributeCollection "{6AFD63DFE70CCD85}" {
+    ItemDisplayName UIInfo "{6AFD63DFE70CCDB4}" {
+     Name "Snørestøvle M/56"
+     Description "Brown leather lace-up field boots."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{6AFD63DFE70CCDBF}" {
+     Weight 2
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 2500
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{6AFD63DFE70CCDBC}" {
+      CameraOrbitAngles -25 25 0
+      CameraDistanceToItem 2.5
+      FOV 10
+      PreviewModel "{091BFF36B9B80004}Assets/Characters/Footwear/SKV_Boots_01/SKV_Boots_01_item.xob"
+     }
+    }
+   }
+  }
+  MeshObject "{5244C34DEE7DBFB4}" {
+   Object "{091BFF36B9B80004}Assets/Characters/Footwear/SKV_Boots_01/SKV_Boots_01_item.xob"
+  }
+  BaseLoadoutClothComponent "{5244C34DEE7DBFB2}" {
+   AreaType LoadoutBootsArea "{6AFD63DFE70CCDA6}" {
+   }
+   WornModel "{E846EFA337508BA6}Assets/Characters/Footwear/SKV_Boots_01/SKV_Boots_01.xob"
+   ItemModel "{091BFF36B9B80004}Assets/Characters/Footwear/SKV_Boots_01/SKV_Boots_01_item.xob"
+   SoundInt 610
+   OverrideMeshesToHide {
+    "Foot_L" "Foot_R"
+   }
+  }
+  ActionsManagerComponent "{5244C34DEE7DBF9F}" {
+   ActionContexts {
+    UserActionContext "{5244C34DEE7DBF83}" {
+     Position PointInfo "{5244C34DEE7DBF80}" {
+      Offset 0 0.1 0
+     }
+    }
+   }
+  }
+ }
+}

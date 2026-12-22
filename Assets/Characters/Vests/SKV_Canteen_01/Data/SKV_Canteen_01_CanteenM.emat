@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{369AD311D7F15623}Assets/Characters/Vests/SKV_Canteen_01/Data/SKV_Canteen_01_CanteenM_BCR.edds"
+ NMOMap "{3C24EFB2ADE2CA3F}Assets/Characters/Vests/SKV_Canteen_01/Data/SKV_Canteen_01_CanteenM_NMO.edds"
+}

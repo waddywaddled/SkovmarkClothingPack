@@ -1,0 +1,28 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "50E0B40D7407B664"
+ components {
+  MeshObject "{51EE72201CEF8651}" {
+   Object "{72AD03BE33406D4F}Assets/Characters/Vests/SKV_Bayonet_01/SKV_Bayonet_01_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "Bayonet"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.4
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 200
+    }
+   }
+   Priority 30
+   MaxCumulativeVolume 0
+   m_fMaxWeight 0
+  }
+  BaseLoadoutClothComponent "{D2CACAC7880D572A}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   WornModel "{283A4D6DB480F770}Assets/Characters/Vests/SKV_Bayonet_01/SKV_Bayonet_01.xob"
+   ItemModel "{72AD03BE33406D4F}Assets/Characters/Vests/SKV_Bayonet_01/SKV_Bayonet_01_item.xob"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "31099C01240CE560"
+ components {
+  MeshObject "{51EE72201CEF8651}" {
+   Object "{A60FF03FEF1A4CCA}Assets/Characters/Vests/SKV_RiflePouch_R_02/SKV_RiflePouch_R_02_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "Rifle Pouch (right)"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.15
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 300
+    }
+   }
+   Priority 30
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 600
+   MaxItemSize 15 15 15
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{DD41DE8BE450D485}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   WornModel "{16173ED4E4CE55BC}Assets/Characters/Vests/SKV_RiflePouch_R_02/SKV_RiflePouch_R_02.xob"
+   ItemModel "{A60FF03FEF1A4CCA}Assets/Characters/Vests/SKV_RiflePouch_R_02/SKV_RiflePouch_R_02_item.xob"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{5C9A3149B5AB7DEC}Assets/Characters/Vests/SKV_Radio_01/Data/SKV_Radio_01_TopPanel_BCR.edds"
+ NMOMap "{4E46DD21C4922F08}Assets/Characters/Vests/SKV_Radio_01/Data/SKV_Radio_01_TopPanel_NMO.edds"
+}

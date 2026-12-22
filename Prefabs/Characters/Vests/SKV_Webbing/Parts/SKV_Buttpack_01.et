@@ -1,0 +1,30 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "50E0B40D7407B664"
+ components {
+  MeshObject "{51EE72201CEF8651}" {
+   Object "{F4BA156B3D03511A}Assets/Characters/Backpacks/SKV_Buttpack_01/SKV_Buttpack_01_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "Buttpack"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.45
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 800
+    }
+   }
+   Priority 30
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 1600
+   MaxItemSize 15 15 15
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{9AEC389A89E5155C}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   WornModel "{1B810D9213E0ED27}Assets/Characters/Backpacks/SKV_Buttpack_01/SKV_Buttpack_01.xob"
+   ItemModel "{F4BA156B3D03511A}Assets/Characters/Backpacks/SKV_Buttpack_01/SKV_Buttpack_01_item.xob"
+  }
+ }
+}

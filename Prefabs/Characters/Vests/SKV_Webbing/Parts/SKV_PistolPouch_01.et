@@ -1,0 +1,30 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "50E0B40D7407B664"
+ components {
+  MeshObject "{51EE72201CEF8651}" {
+   Object "{61725AFF3671EEC6}Assets/Characters/Vests/SKV_PistolPouch_01/SKV_PistolPouch_01_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "Pistol Pouch"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.15
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 250
+    }
+   }
+   Priority 30
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 500
+   MaxItemSize 15 15 15
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{46DC077241379AC9}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   WornModel "{461553B0FA4179D6}Assets/Characters/Vests/SKV_PistolPouch_01/SKV_PistolPouch_01.xob"
+   ItemModel "{61725AFF3671EEC6}Assets/Characters/Vests/SKV_PistolPouch_01/SKV_PistolPouch_01_item.xob"
+  }
+ }
+}

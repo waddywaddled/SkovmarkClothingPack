@@ -1,0 +1,61 @@
+GameEntity : "{B89432A8B5F489E5}Prefabs/Characters/Core/Uniform_Base.et" {
+ ID "5104869D194C6243"
+ components {
+  MeshObject "{5104869D194C6262}" {
+   Object "{AF8DB08AB21ABD4B}Assets/Characters/Uniforms/SKV_Pants_01/SKV_Pants_01_item.xob"
+   PixelSizeScale 3
+  }
+  SCR_SoundDataComponent "{5B18D20B7AC00DA6}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D209080A5D15}" {
+     m_sSoundProject "{727E913C87275968}Sounds/Items/_SharedData/PickUp/Items_PickUp_Uniform_Zipper.acp"
+    }
+    SCR_AudioSourceConfiguration "{5B18D2091B885AE6}" {
+     m_sSoundProject "{727E913C87275968}Sounds/Items/_SharedData/PickUp/Items_PickUp_Uniform_Zipper.acp"
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB01D5B9A306}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB01245CDF32}" {
+    ItemDisplayName UIInfo "{5222CB0109A04AB2}" {
+     Name "Kampbukser M/56"
+     Description "Wool field trousers."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.9
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 2000
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{555292467DA11B7C}" {
+      CameraOffset 0 0.05 0
+      PreviewWornModel 1
+      PreviewModel "{8A70D89E517A99E3}Assets/Characters/Uniforms/SKV_Pants_01/SKV_Pants_01.xob"
+     }
+    }
+   }
+   UseCapacityCoefficient 0
+   CapacityCoefficient 1
+   MaxCumulativeVolume 1600
+   MaxItemSize 10 10 10
+   m_fMaxWeight 10
+  }
+  BaseLoadoutClothComponent "{5104869D194C627A}" {
+   AreaType LoadoutPantsArea "{6AFD63DD778A8649}" {
+   }
+   WornModel "{8A70D89E517A99E3}Assets/Characters/Uniforms/SKV_Pants_01/SKV_Pants_01.xob"
+   ItemModel "{AF8DB08AB21ABD4B}Assets/Characters/Uniforms/SKV_Pants_01/SKV_Pants_01_item.xob"
+   SoundInt 510
+  }
+  ActionsManagerComponent "{5104869D194C6245}" {
+   ActionContexts {
+    UserActionContext "{5104869D194C624D}" {
+     Position PointInfo "{5104869D194C6273}" {
+      Offset 0 0.05 0
+     }
+    }
+   }
+  }
+ }
+}

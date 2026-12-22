@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{02D0C9E84741C26D}Assets/Characters/Vests/SKV_Radio_01/Data/SKV_Radio_01_Webbing_BCR.edds"
+ NMOMap "{D57E6296C1637388}Assets/Characters/Vests/SKV_Radio_01/Data/SKV_Radio_01_Webbing_NMO.edds"
+}

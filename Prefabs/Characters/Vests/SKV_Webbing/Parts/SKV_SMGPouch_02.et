@@ -1,0 +1,30 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "896CBA414B1508B3"
+ components {
+  MeshObject "{51EE72201CEF8651}" {
+   Object "{CBB6D1718EAFCABE}Assets/Characters/Vests/SKV_SMGPouch_02/SKV_SMGPouch_02_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "SMG Pouch"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.2
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 400
+    }
+   }
+   Priority 30
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 800
+   MaxItemSize 15 15 15
+   m_fMaxWeight 8
+  }
+  BaseLoadoutClothComponent "{EBB783AC6924BF3D}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   WornModel "{A6AD120AC7699278}Assets/Characters/Vests/SKV_SMGPouch_02/SKV_SMGPouch_02.xob"
+   ItemModel "{CBB6D1718EAFCABE}Assets/Characters/Vests/SKV_SMGPouch_02/SKV_SMGPouch_02_item.xob"
+  }
+ }
+}

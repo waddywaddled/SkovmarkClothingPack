@@ -1,0 +1,8 @@
+MatPBRBasic : "{5CDDE2709BA9A5EE}Assets/_BaseMaterials/Characters_MatPBRBasic.emat" {
+ Cull none
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ OpacityMap "{70A53F4EA373F142}Assets/Characters/Basebody/Data/HeadClipping_A.edds"
+ BCRMap "{DDD8039089ED0196}Assets/Characters/Headgear/SKV_GarrisonCap_01/Data/SKV_GarrisonCap_01_Garison_hatM_BCR.edds"
+ NMOMap "{4264BC652098ECB8}Assets/Characters/Headgear/SKV_GarrisonCap_01/Data/SKV_GarrisonCap_01_Garison_hatM_NMO.edds"
+}

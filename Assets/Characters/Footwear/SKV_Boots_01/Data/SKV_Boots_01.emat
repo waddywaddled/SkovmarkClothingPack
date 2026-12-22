@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{81F55DAEBC3AF0A1}Assets/Characters/Footwear/SKV_Boots_01/Data/SKV_Boots_01_BCR.edds"
+ NMOMap "{B92DE63C654DA23F}Assets/Characters/Footwear/SKV_Boots_01/Data/SKV_Boots_01_NMO.edds"
+}

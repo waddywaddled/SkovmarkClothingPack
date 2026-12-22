@@ -1,0 +1,48 @@
+GameEntity : "{EC0071079B219026}Prefabs/Characters/Core/Headgear_Helmet_Base.et" {
+ ID "5112706CD4157AC7"
+ components {
+  MeshObject "{5112706CD4157AE0}" {
+   Object "{1FE676485524E616}Assets/Characters/Headgear/SKV_Helmet_Web_01/SKV_Helmet_Web_01_item.xob"
+  }
+  SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
+   Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
+    ItemDisplayName UIInfo "{126A86A85F47D2C3}" {
+     Name "Stålhjelm M/56 (Net)"
+     Description "Skovmark army steel helmet with helmet net"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{52C8D6029109345E}" {
+     Weight 1.4
+     SizeSetupStrategy Manual
+     ItemVolume 2600
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52D2D35767351900}" {
+      CameraDistanceToItem 1.4
+     }
+    }
+   }
+  }
+  SCR_SoundDataComponent "{5B18D20B1F8073E0}" {
+   m_aAudioSourceConfiguration {
+    SCR_AudioSourceConfiguration "{5B18D20930D9E274}" {
+     m_sSoundProject "{0737072109E39224}Sounds/Items/_SharedData/Drop/Items_Drop_Helmet.acp"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5112706CD4157AF8}" {
+   WornModel "{FA2CEB1BD44A1146}Assets/Characters/Headgear/SKV_Helmet_Web_01/SKV_Helmet_Web_01.xob"
+   ItemModel "{1FE676485524E616}Assets/Characters/Headgear/SKV_Helmet_Web_01/SKV_Helmet_Web_01_item.xob"
+   PhysicsOnWearEnabled 1
+   AnimateCollidersOnWear 1
+  }
+  ActionsManagerComponent "{5112706CD4157AC9}" {
+   ActionContexts {
+    UserActionContext "{5112706CD4157AF3}" {
+     Position PointInfo "{5112706CD4157AF0}" {
+      Offset 0 0.07 0
+     }
+    }
+   }
+  }
+ }
+}

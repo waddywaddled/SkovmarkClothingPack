@@ -1,0 +1,28 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "819E7F7970A8D7FB"
+ components {
+  MeshObject "{51EE72201CEF8651}" {
+   Object "{ADBF52EC67D37ED5}Assets/Characters/Vests/SKV_Canteen_02/SKV_Canteen_02_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "Canteen"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.6
+     SizeSetupStrategy Manual
+     ItemDimensions 15 15 15
+     ItemVolume 200
+    }
+   }
+   Priority 30
+   MaxCumulativeVolume 0
+   m_fMaxWeight 0
+  }
+  BaseLoadoutClothComponent "{4AFD6B4A4EA38570}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   WornModel "{884F5BCA8490CF68}Assets/Characters/Vests/SKV_Canteen_02/SKV_Canteen_02.xob"
+   ItemModel "{ADBF52EC67D37ED5}Assets/Characters/Vests/SKV_Canteen_02/SKV_Canteen_02_item.xob"
+  }
+ }
+}

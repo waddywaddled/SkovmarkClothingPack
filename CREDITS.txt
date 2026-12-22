@@ -1,0 +1,7 @@
+Skovmark Clothing Pack - credits
+
+Clothing models that use the character skeleton and skin weights transferred from
+"Sample Mod - New Character" in the Arma Reforger Samples by Bohemia Interactive are used
+under the Arma Public License (APL): attribution, non-commercial, Arma only.
+https://www.bohemia.net/community/licenses/arma-public-license
+Bohemia Interactive does not endorse this mod.

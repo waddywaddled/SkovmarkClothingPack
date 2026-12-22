@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{1049FA0B37D4C767}Assets/Characters/Backpacks/SKV_Buttpack_01/Data/SKV_Buttpack_01_ButtPackM_BCR.edds"
+ NMOMap "{DEF507FB78E63E8C}Assets/Characters/Backpacks/SKV_Buttpack_01/Data/SKV_Buttpack_01_ButtPackM_NMO.edds"
+}
