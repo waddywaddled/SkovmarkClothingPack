@@ -33,7 +33,7 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
    Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
     ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
      Name "Feltradio M/60"
-     Description "Skovmark army man-pack radio (long range)"
+     Description "Skovmark army man-pack radio (short range)"
     }
     ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
      Weight 3.5

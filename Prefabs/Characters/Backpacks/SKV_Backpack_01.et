@@ -18,6 +18,9 @@ GenericEntity : "{09D6A1C9543E4A95}Prefabs/Items/Core/Backpack_Base.et" {
      }
     }
    }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 34770
+   MaxItemSize 41 20 46
   }
   BaseLoadoutClothComponent "{511E9C6ADE70F7BB}" {
    WornModel "{422F73D9330E0AF8}Assets/Characters/Backpacks/SKV_Backpack_01/SKV_Backpack_01.xob"

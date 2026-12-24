@@ -7,7 +7,7 @@ GameEntity : "{17F335BF60DD2550}Prefabs/Characters/Core/Headgear_Base.et" {
   SCR_HeadgearInventoryItemComponent "{5244E4431E28A759}" {
    Attributes SCR_ItemAttributeCollection "{5244E4431DA56D64}" {
     ItemDisplayName UIInfo "{5244E443130B31B9}" {
-     Name "Garrison Cap"
+     Name "Hue M/57"
      Description "Skovmark army garrison cap"
     }
     ItemPhysAttributes ItemPhysicalAttributes "{52C8D6029109345E}" {
