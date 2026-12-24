@@ -3,6 +3,8 @@ MatPBRBasic : "{5CDDE2709BA9A5EE}Assets/_BaseMaterials/Characters_MatPBRBasic.em
  AllowUserAlphaBias 1
  DisableUserAphaInShadow 1
  OpacityMap "{70A53F4EA373F142}Assets/Characters/Basebody/Data/HeadClipping_A.edds"
+ RoughnessScale 3
+ MetalnessScale 0
  BCRMap "{95D59D5EE5C78D39}Assets/Characters/Headgear/SKV_Helmet_Scrim_01/Data/SKV_Helmet_Scrim_01_ScrimM_BCR.edds"
  NMOMap "{E8168B4DF4868060}Assets/Characters/Headgear/SKV_Helmet_Scrim_01/Data/SKV_Helmet_Scrim_01_ScrimM_NMO.edds"
 }

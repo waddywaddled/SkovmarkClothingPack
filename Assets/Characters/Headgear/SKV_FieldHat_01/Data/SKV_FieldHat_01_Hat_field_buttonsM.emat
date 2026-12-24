@@ -3,6 +3,8 @@ MatPBRBasic : "{5CDDE2709BA9A5EE}Assets/_BaseMaterials/Characters_MatPBRBasic.em
  AllowUserAlphaBias 1
  DisableUserAphaInShadow 1
  OpacityMap "{70A53F4EA373F142}Assets/Characters/Basebody/Data/HeadClipping_A.edds"
+ RoughnessScale 0.75
+ MetalnessScale 1.5
  BCRMap "{72317FF159C8B086}Assets/Characters/Headgear/SKV_FieldHat_01/Data/SKV_FieldHat_01_Hat_field_buttonsM_BCR.edds"
  NMOMap "{91664246B23B26AA}Assets/Characters/Headgear/SKV_FieldHat_01/Data/SKV_FieldHat_01_Hat_field_buttonsM_NMO.edds"
 }

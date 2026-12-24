@@ -3,6 +3,10 @@ MatPBRBasic : "{5CDDE2709BA9A5EE}Assets/_BaseMaterials/Characters_MatPBRBasic.em
  AllowUserAlphaBias 1
  DisableUserAphaInShadow 1
  OpacityMap "{70A53F4EA373F142}Assets/Characters/Basebody/Data/HeadClipping_A.edds"
+ RoughnessScale 3
+ MetalnessScale 0
+ DielectricReflectance 0.03
+ CavityFromAO 0.7
  BCRMap "{4BA3BD95BD82DD3B}Assets/Characters/Headgear/SKV_Helmet_Web_01/Data/SKV_Helmet_Web_01_Helmet_webM_BCR.edds"
  NMOMap "{7F69728A35CFF39C}Assets/Characters/Headgear/SKV_Helmet_Web_01/Data/SKV_Helmet_Web_01_Helmet_webM_NMO.edds"
 }
