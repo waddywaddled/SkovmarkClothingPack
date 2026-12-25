@@ -18,9 +18,9 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
    }
    Priority 30
    UseCapacityCoefficient 0
-   MaxCumulativeVolume 800
+   MaxCumulativeVolume 0
    MaxItemSize 15 15 15
-   m_fMaxWeight 8
+   m_fMaxWeight 0
   }
   BaseLoadoutClothComponent "{EBB783AC6924BF3D}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
    WornModel "{A6AD120AC7699278}Assets/Characters/Vests/SKV_SMGPouch_02/SKV_SMGPouch_02.xob"

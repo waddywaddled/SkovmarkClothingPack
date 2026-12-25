@@ -1,0 +1,88 @@
+//! Pouch that only takes, or never takes, items for one kind of magazine well.
+//! Used by the Rifle Grenadier webbing: the rifle grenades have a pouch of their own.
+class SKV_PouchStorageComponentClass : SCR_UniversalInventoryStorageComponentClass
+{
+}
+
+class SKV_PouchStorageComponent : SCR_UniversalInventoryStorageComponent
+{
+	[Attribute("", UIWidgets.EditBox, "Only takes items for this magazine well (class name). Empty: takes anything.")]
+	protected string m_sOnlyMagazineWell;
+
+	[Attribute("", UIWidgets.EditBox, "Never takes items for this magazine well (class name).")]
+	protected string m_sNotMagazineWell;
+
+	protected static ref map<ResourceName, string> s_mPrefabWells = new map<ResourceName, string>();
+
+	//------------------------------------------------------------------------------------------------
+	protected bool SKV_IsWellAllowed(string well)
+	{
+		if (!m_sOnlyMagazineWell.IsEmpty() && well != m_sOnlyMagazineWell)
+			return false;
+
+		return m_sNotMagazineWell.IsEmpty() || well != m_sNotMagazineWell;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected static string SKV_GetWell(IEntity item)
+	{
+		if (!item)
+			return string.Empty;
+
+		BaseMagazineComponent magazine = BaseMagazineComponent.Cast(item.FindComponent(BaseMagazineComponent));
+		if (!magazine || !magazine.GetMagazineWell())
+			return string.Empty;
+
+		return magazine.GetMagazineWell().Type().ToString();
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected static string SKV_GetWell(ResourceName prefab)
+	{
+		string well;
+		if (s_mPrefabWells.Find(prefab, well))
+			return well;
+
+		Resource resource = Resource.Load(prefab);
+		if (resource && resource.IsValid())
+		{
+			IEntityComponentSource magazine = SCR_BaseContainerTools.FindComponentSource(resource, "MagazineComponent");
+			if (magazine)
+			{
+				BaseContainer wellSource = magazine.GetObject("MagazineWell");
+				if (wellSource)
+					well = wellSource.GetClassName();
+			}
+		}
+
+		s_mPrefabWells.Set(prefab, well);
+		return well;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	override bool CanStoreItem(IEntity item, int slotID)
+	{
+		if (!SKV_IsWellAllowed(SKV_GetWell(item)))
+			return false;
+
+		return super.CanStoreItem(item, slotID);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	override bool CanStoreResource(ResourceName resourceName, int slotID)
+	{
+		if (!SKV_IsWellAllowed(SKV_GetWell(resourceName)))
+			return false;
+
+		return super.CanStoreResource(resourceName, slotID);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	override bool CanReplaceItem(IEntity nextItem, int slotID)
+	{
+		if (!SKV_IsWellAllowed(SKV_GetWell(nextItem)))
+			return false;
+
+		return super.CanReplaceItem(nextItem, slotID);
+	}
+}

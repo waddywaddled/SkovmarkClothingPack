@@ -18,9 +18,9 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
    }
    Priority 30
    UseCapacityCoefficient 0
-   MaxCumulativeVolume 600
+   MaxCumulativeVolume 0
    MaxItemSize 15 15 15
-   m_fMaxWeight 8
+   m_fMaxWeight 0
   }
   BaseLoadoutClothComponent "{DD41DE8BE450D485}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
    WornModel "{8EA3C546C22C343C}Assets/Characters/Vests/SKV_RiflePouch_R_01/SKV_RiflePouch_R_01.xob"

@@ -1,0 +1,9 @@
+GenericEntity : "{E16E315189E22E25}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_FrontPouch_L_01.et" {
+ ID "50E0B40D7407B664"
+ components {
+  SCR_UniversalInventoryStorageComponent "{5222CB03D1147687}" {
+   MaxCumulativeVolume 1700
+   m_fMaxWeight 8
+  }
+ }
+}

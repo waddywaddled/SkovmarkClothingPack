@@ -1,0 +1,39 @@
+GenericEntity : "{6EAD9EEE5705B68A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_base.et" {
+ ID "50D8C49B3558F152"
+ components {
+  ClothNodeStorageComponent "{ADF82BE4EC9E23DD}" {
+   Attributes SCR_ItemAttributeCollection "{E40F29E01B987D28}" {
+    ItemDisplayName UIInfo "{7E092B327D4423A7}" {
+     Name "Oppakningssystem M/56 (Automatic Rifleman)"
+     Description "Skovmark army load-bearing webbing"
+    }
+   }
+   MaxCumulativeVolume 2300
+  }
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   Slots {
+    LoadoutSlotInfo FrontPouchR2 {
+     Prefab "{63A31AAEC2E8104C}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_FrontPouch_R_02.et"
+    }
+    LoadoutSlotInfo RiflePouchL2 {
+     Prefab "{8EDC83DAF4E8A1AF}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_RiflePouch_L_02.et"
+    }
+    LoadoutSlotInfo RiflePouchL3 {
+     Prefab "{FD6573FE40A7FE1D}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_RiflePouch_L_03.et"
+    }
+    LoadoutSlotInfo RiflePouchR3 {
+     Prefab "{ACE2D70D4B3BF252}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_RiflePouch_R_03.et"
+    }
+    LoadoutSlotInfo RiflePouchR4 {
+     Prefab "{C158E0A0769F980F}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_RiflePouch_R_04.et"
+    }
+    LoadoutSlotInfo RiflePouchR5 {
+     Prefab "{B84025048E3AC6C2}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_RiflePouch_R_05.et"
+    }
+    LoadoutSlotInfo Canteen {
+     Prefab "{889B9CEE517F3E0C}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_Canteen_01.et"
+    }
+   }
+  }
+ }
+}

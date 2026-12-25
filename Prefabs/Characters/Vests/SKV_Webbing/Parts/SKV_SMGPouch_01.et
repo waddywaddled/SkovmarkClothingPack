@@ -18,7 +18,7 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
    }
    Priority 30
    UseCapacityCoefficient 0
-   MaxCumulativeVolume 800
+   MaxCumulativeVolume 1900
    MaxItemSize 15 15 15
    m_fMaxWeight 8
   }

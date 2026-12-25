@@ -64,6 +64,22 @@ GenericEntity : "{93690AE7A4BAD926}Prefabs/Characters/Core/Vest_Base.et" {
     }
     LoadoutSlotInfo Radio {
     }
+    LoadoutSlotInfo FrontPouchL2 {
+    }
+    LoadoutSlotInfo FrontPouchR2 {
+    }
+    LoadoutSlotInfo RiflePouchL2 {
+    }
+    LoadoutSlotInfo RiflePouchL3 {
+    }
+    LoadoutSlotInfo RiflePouchR3 {
+    }
+    LoadoutSlotInfo RiflePouchR4 {
+    }
+    LoadoutSlotInfo RiflePouchR5 {
+    }
+    LoadoutSlotInfo RifleGrenadePouch {
+    }
    }
    WornModel "{0EB583EEDCB26359}Assets/Characters/Vests/SKV_Belts_01/SKV_Belts_01.xob"
    ItemModel "{E1DF37B106B012A6}Assets/Characters/Vests/SKV_Belts_01/SKV_Belts_01_item.xob"

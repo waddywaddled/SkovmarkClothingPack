@@ -13,7 +13,7 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
      "Frequency resolution" 200
     }
     RadioTransceiver "{094D5419E2D8FFDF}" {
-     ChannelFrequency 46000
+     ChannelFrequency 39000
      "Transmitting Range" 2000
      "Min tunable frequency" 30000
      "Max tunable frequency" 76000
@@ -34,26 +34,31 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
     ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
      Name "Feltradio M/60"
      Description "Skovmark army man-pack radio (short range)"
+     Icon "{CF038C42DC15871B}UI/Textures/VON/ANPRC77-100px_UI.edds"
     }
     ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
      Weight 3.5
      SizeSetupStrategy Manual
-     ItemDimensions 15 15 15
+     ItemDimensions 28 13 8
      ItemVolume 600
     }
     CustomAttributes {
      SCR_VONPreviewAttributes "{383ADDEAF00E9D98}" {
       CameraOrbitAngles 0 200 0
-      CameraDistanceToItem 0.9
+      CameraDistanceToItem 0.55
       FOV 40
      }
     }
+    m_Size SLOT_1x1
    }
    Priority 30
+   UseCapacityCoefficient 0
    MaxCumulativeVolume 0
    m_fMaxWeight 0
   }
   BaseLoadoutClothComponent "{4B60E87CADFBD0B4}" : "{2B73E7D11406DC4D}Prefabs/Characters/Core/BaseLoadoutCloth_Base.ct" {
+   AreaType SKV_LoadoutRadioArea "{6D1F0A53C2B84E72}" {
+   }
    WornModel "{A1FB8807B1D59EBB}Assets/Characters/Vests/SKV_Radio_01/SKV_Radio_01.xob"
    ItemModel "{6F904B957553E892}Assets/Characters/Vests/SKV_Radio_01/SKV_Radio_01_item.xob"
   }

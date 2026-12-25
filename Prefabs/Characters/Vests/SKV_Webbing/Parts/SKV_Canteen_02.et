@@ -17,6 +17,7 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
     }
    }
    Priority 30
+   UseCapacityCoefficient 0
    MaxCumulativeVolume 0
    m_fMaxWeight 0
   }

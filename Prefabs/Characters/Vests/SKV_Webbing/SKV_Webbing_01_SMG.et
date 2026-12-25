@@ -8,6 +8,7 @@ GenericEntity : "{6EAD9EEE5705B68A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webb
      Description "Skovmark army load-bearing webbing"
     }
    }
+   MaxCumulativeVolume 1900
   }
   BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
    Slots {

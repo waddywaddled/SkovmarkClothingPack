@@ -1,0 +1,15 @@
+GenericEntity : "{A68A5F6D30C0A003}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_FrontPouch_L_02.et" {
+ ID "50E0B40D7407B664"
+ components {
+  SKV_PouchStorageComponent "{5222CB03D1147687}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB03CBA95936}" {
+    ItemDisplayName UIInfo "{5222CB03C0C44D6C}" {
+     Name "Rifle Grenade Pouch"
+    }
+   }
+   MaxCumulativeVolume 1800
+   m_fMaxWeight 8
+   m_sOnlyMagazineWell "MagazineWellSKV_Energa"
+  }
+ }
+}
