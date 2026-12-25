@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{23EBF7B6FAED41A1}Assets/Characters/Uniforms/SKV_SmokeTop_01/Data/SKV_SmokeTop_01.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

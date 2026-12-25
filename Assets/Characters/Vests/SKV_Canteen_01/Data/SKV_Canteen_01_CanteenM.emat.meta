@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7E354E825E78090F}Assets/Characters/Vests/SKV_Canteen_01/Data/SKV_Canteen_01_CanteenM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BD635F2E6B127774}Assets/Characters/Vests/SKV_FrontPouch_L_01/Data/SKV_FrontPouch_L_01_F_L_PouchM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

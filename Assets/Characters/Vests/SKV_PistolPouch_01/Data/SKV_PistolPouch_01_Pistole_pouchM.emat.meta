@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A31B589B166E0544}Assets/Characters/Vests/SKV_PistolPouch_01/Data/SKV_PistolPouch_01_Pistole_pouchM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

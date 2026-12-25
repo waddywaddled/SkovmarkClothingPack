@@ -1,0 +1,58 @@
+MetaFileClass {
+ Name "{F74B61E8BE252BEB}Assets/Characters/Headgear/SKV_Helmet_01/SKV_Helmet_01_item.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{5538C403A73F1B93}" {
+     SourceMaterial "Helmet_beltM"
+     AssignedMaterial "{9244C7A41F96D028}Assets/Characters/Headgear/SKV_Helmet_01/Data/SKV_Helmet_01_Helmet_beltM.emat"
+    }
+    MaterialAssignClass "{EF3A25870EF0E45C}" {
+     SourceMaterial "Metallic_helmetM"
+     AssignedMaterial "{2039D9CDBFD9AF9A}Assets/Characters/Headgear/SKV_Helmet_01/Data/SKV_Helmet_01_Metallic_helmetM.emat"
+    }
+   }
+   MeshParams {
+    MeshParam Helmet_Belt {
+    }
+    MeshParam Helmet_base {
+    }
+   }
+   GeometryParams {
+    GeometryParam UBX_Item {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{A40222E16991AB27}Common/Materials/Game/PersonalProtection/manganese_steel_1.12mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{427F77215BB77D0B}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.17 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{DCC8D001C0848889}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{A3CD9FC00C47180B}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{4781060382ED09FB}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{C7ABF5053E450F5C}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{72CE9F204CB317D1}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{47817651F9E98111}Assets/Characters/Vests/SKV_WaistBelt_01/Data/SKV_WaistBelt_01_BeltM1.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

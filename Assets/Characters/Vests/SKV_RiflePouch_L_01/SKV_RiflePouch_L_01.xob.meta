@@ -1,0 +1,44 @@
+MetaFileClass {
+ Name "{F23A8441406D3ECD}Assets/Characters/Vests/SKV_RiflePouch_L_01/SKV_RiflePouch_L_01.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSkinning 1
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{2B60B99A51E16DB7}" {
+     SourceMaterial "LRiflePouchM"
+     AssignedMaterial "{95AADE46DD373C0C}Assets/Characters/Vests/SKV_RiflePouch_L_01/Data/SKV_RiflePouch_L_01_LRiflePouchM.emat"
+    }
+   }
+   MeshParams {
+    MeshParam LRiflepouch {
+    }
+   }
+   Common TXOCommonClass "{E6C2E92E310AB6AF}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.17 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{8F5BF105F58AFEE0}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{22D23562D0B361CF}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{CB04B095E5558D34}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{313662622A01598A}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{34B384765DF625C1}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{FFFB4F684A1017AD}Assets/Characters/Vests/SKV_MGPouches_01/Data/SKV_MGPouches_01_MG_FrontM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

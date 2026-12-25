@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{D1E879B28CD1EE7C}Assets/Characters/Vests/SKV_Bayonet_01/Data/SKV_Bayonet_01_Bayonette_coverM1.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

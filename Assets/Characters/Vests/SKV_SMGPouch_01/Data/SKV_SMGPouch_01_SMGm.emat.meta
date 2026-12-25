@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{23A851BE30497134}Assets/Characters/Vests/SKV_SMGPouch_01/Data/SKV_SMGPouch_01_SMGm.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

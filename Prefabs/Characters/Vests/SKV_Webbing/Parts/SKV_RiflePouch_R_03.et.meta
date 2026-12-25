@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{ACE2D70D4B3BF252}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_RiflePouch_R_03.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

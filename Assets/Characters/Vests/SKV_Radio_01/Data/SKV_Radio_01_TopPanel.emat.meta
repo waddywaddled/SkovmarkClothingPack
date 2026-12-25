@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7C99D6DD11C8E744}Assets/Characters/Vests/SKV_Radio_01/Data/SKV_Radio_01_TopPanel.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

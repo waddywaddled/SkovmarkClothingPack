@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{BA97E7E16C0E4C09}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_AsstAutoRifleman.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

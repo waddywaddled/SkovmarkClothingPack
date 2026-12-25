@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5EBB8D6325C3A709}Assets/Characters/Vests/SKV_Radio_01/Data/SKV_Radio_01_Antenna.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

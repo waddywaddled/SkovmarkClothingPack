@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2039D9CDBFD9AF9A}Assets/Characters/Headgear/SKV_Helmet_01/Data/SKV_Helmet_01_Metallic_helmetM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E1D552A4435AAF31}Assets/Characters/Backpacks/SKV_Buttpack_01/Data/SKV_Buttpack_01_MatelasM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

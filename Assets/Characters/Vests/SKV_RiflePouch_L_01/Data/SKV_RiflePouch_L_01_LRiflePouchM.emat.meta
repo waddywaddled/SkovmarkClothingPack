@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{95AADE46DD373C0C}Assets/Characters/Vests/SKV_RiflePouch_L_01/Data/SKV_RiflePouch_L_01_LRiflePouchM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

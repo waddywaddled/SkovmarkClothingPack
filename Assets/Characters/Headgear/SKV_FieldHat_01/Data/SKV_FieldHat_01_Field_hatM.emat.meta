@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7E7E240965223455}Assets/Characters/Headgear/SKV_FieldHat_01/Data/SKV_FieldHat_01_Field_hatM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,50 @@
+MetaFileClass {
+ Name "{DC4723861C94C92E}Assets/Characters/Vests/SKV_Canteen_01/SKV_Canteen_01.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSkinning 1
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{A3E0A6A7F308D208}" {
+     SourceMaterial "CanteenM"
+     AssignedMaterial "{7E354E825E78090F}Assets/Characters/Vests/SKV_Canteen_01/Data/SKV_Canteen_01_CanteenM.emat"
+    }
+    MaterialAssignClass "{77CB4B9D0EB4BA97}" {
+     SourceMaterial "Canteen_belts"
+     AssignedMaterial "{48A573289925E562}Assets/Characters/Vests/SKV_Canteen_01/Data/SKV_Canteen_01_Canteen_belts.emat"
+    }
+   }
+   MeshParams {
+    MeshParam Canteen {
+    }
+    MeshParam Canteen_Belt {
+    }
+   }
+   Common TXOCommonClass "{F92A48C2F340CC19}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.17 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{B5562797DE60BCD4}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{4056C1287D460347}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{415DBF96513BD1D1}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{CFEE0A7F1B1CC8A5}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{9C070A6E50C5649D}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

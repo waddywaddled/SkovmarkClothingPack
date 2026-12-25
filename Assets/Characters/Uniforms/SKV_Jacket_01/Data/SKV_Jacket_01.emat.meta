@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{34081F69FE40F74B}Assets/Characters/Uniforms/SKV_Jacket_01/Data/SKV_Jacket_01.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A9ECCBF527188992}Assets/Characters/Headgear/SKV_FieldHat_01/Data/SKV_FieldHat_01_Hat_field_buttonsM.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

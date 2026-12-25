@@ -1,0 +1,64 @@
+MetaFileClass {
+ Name "{1FE676485524E616}Assets/Characters/Headgear/SKV_Helmet_Web_01/SKV_Helmet_Web_01_item.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{9D37D00FF5457242}" {
+     SourceMaterial "Helmet_beltM"
+     AssignedMaterial "{9244C7A41F96D028}Assets/Characters/Headgear/SKV_Helmet_01/Data/SKV_Helmet_01_Helmet_beltM.emat"
+    }
+    MaterialAssignClass "{FA9169330E7A0F0B}" {
+     SourceMaterial "Metallic_helmetM"
+     AssignedMaterial "{2039D9CDBFD9AF9A}Assets/Characters/Headgear/SKV_Helmet_01/Data/SKV_Helmet_01_Metallic_helmetM.emat"
+    }
+    MaterialAssignClass "{1A9114DDDBC743C4}" {
+     SourceMaterial "Helmet_webM"
+     AssignedMaterial "{629DE09E99903584}Assets/Characters/Headgear/SKV_Helmet_Web_01/Data/SKV_Helmet_Web_01_Helmet_webM.emat"
+    }
+   }
+   MeshParams {
+    MeshParam Helmet_Belt {
+    }
+    MeshParam Helmet_base {
+    }
+    MeshParam Helmet_web {
+    }
+   }
+   GeometryParams {
+    GeometryParam UBX_Item {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{A40222E16991AB27}Common/Materials/Game/PersonalProtection/manganese_steel_1.12mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{350CA96D093F0FA8}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.17 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{D83D5037486F6B39}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{FF2CD78AE386FF5E}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{82416E503EC8A75F}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{D9BD5DD7271F76B4}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{44CABEAFDDC194D3}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{AFD00F9555A1053B}Assets/Characters/Footwear/SKV_Boots_01/Data/SKV_Boots_01.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

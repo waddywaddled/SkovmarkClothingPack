@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B16DEDE70EFE7787}Assets/Characters/Backpacks/SKV_MedicCase_01/Data/SKV_MedicCase_01_Medic_caseM1.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}
