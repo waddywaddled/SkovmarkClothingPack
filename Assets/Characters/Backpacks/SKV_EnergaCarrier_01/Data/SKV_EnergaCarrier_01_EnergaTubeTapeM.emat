@@ -1,5 +1,0 @@
-MatPBRBasic {
- Cull none
- BCRMap "{6DD0F8AD9483F2BB}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_EnergaTubeTapeM_BCR.edds"
- NMOMap "{BFEF16EDBE1A11C0}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_EnergaTubeTapeM_NMO.edds"
-}

@@ -5,21 +5,9 @@ MetaFileClass {
    ExportSkinning 1
    ExportSceneHierarchy 1
    MaterialAssigns {
-    MaterialAssignClass "{D6361F1BFA15CB32}" {
-     SourceMaterial "EnergaTubeM"
-     AssignedMaterial "{6122538A66605E28}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_EnergaTubeM.emat"
-    }
-    MaterialAssignClass "{891222BE57C443D1}" {
-     SourceMaterial "EnergaTubeTapeM"
-     AssignedMaterial "{6BC3767554E9E8C4}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_EnergaTubeTapeM.emat"
-    }
-    MaterialAssignClass "{CA9B7426F1762452}" {
-     SourceMaterial "GrenadeStrapM"
-     AssignedMaterial "{3200454705896DA5}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_GrenadeStrapM.emat"
-    }
-    MaterialAssignClass "{F4E559D44695D2B8}" {
-     SourceMaterial "EnergaBuckleM"
-     AssignedMaterial "{994F41CC790A8B94}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_EnergaBuckleM.emat"
+    MaterialAssignClass "{5CF995A9DC26D2A5}" {
+     SourceMaterial "EnergaCarrierM"
+     AssignedMaterial "{CCD8EA6AC58B8B2A}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_EnergaCarrierM.emat"
     }
    }
    MeshParams {
@@ -30,7 +18,7 @@ MetaFileClass {
    }
    ApplicationVendor "Blender Foundation"
    ApplicationName "Blender (stable FBX IO)"
-   ApplicationVersion "4.5.17 LTS"
+   ApplicationVersion "4.5.18 LTS"
   }
   FBXResourceClass XBOX_ONE : PC {
    Common TXOCommonClass "{6D3CCE0970A26C2F}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {

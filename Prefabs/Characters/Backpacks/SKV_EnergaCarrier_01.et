@@ -8,7 +8,7 @@ GenericEntity : "{09D6A1C9543E4A95}Prefabs/Items/Core/Backpack_Base.et" {
    Attributes SCR_ItemAttributeCollection "{5222CB039E9715D1}" {
     ItemDisplayName UIInfo "{DA6BAA4D60CA997A}" {
      Name "Energa Rifle Grenade Carrier"
-     Description "Two tubes on leather straps, worn on the back. Holds two Energa rifle grenades."
+     Description "Two tubes on canvas straps, worn on the back. Holds two Energa rifle grenades."
     }
     ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
      Weight 0.9
