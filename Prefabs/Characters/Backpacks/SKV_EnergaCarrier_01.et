@@ -1,0 +1,44 @@
+GenericEntity : "{09D6A1C9543E4A95}Prefabs/Items/Core/Backpack_Base.et" {
+ ID "511E9C6ADE70F798"
+ components {
+  MeshObject "{511E9C6ADE70F7BD}" {
+   Object "{C6BB1FFF122B9577}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/SKV_EnergaCarrier_01_item.xob"
+  }
+  SCR_UniversalInventoryStorageComponent "{5222CB03A40528FA}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB039E9715D1}" {
+    ItemDisplayName UIInfo "{DA6BAA4D60CA997A}" {
+     Name "Energa Rifle Grenade Carrier"
+     Description "Two tubes on leather straps, worn on the back. Holds two Energa rifle grenades."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.9
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{52BCBDD2B54658EC}" {
+      CameraDistanceToItem 3
+      FOV 10
+      PreviewModel "{B2E9CC1AA477C310}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/SKV_EnergaCarrier_01.xob"
+     }
+    }
+   }
+   UseCapacityCoefficient 0
+   MaxCumulativeVolume 1800
+   MaxItemSize 10 10 41
+  }
+  BaseLoadoutClothComponent "{511E9C6ADE70F7BB}" {
+   WornModel "{B2E9CC1AA477C310}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/SKV_EnergaCarrier_01.xob"
+   ItemModel "{C6BB1FFF122B9577}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/SKV_EnergaCarrier_01_item.xob"
+   SoundInt 810
+  }
+  ActionsManagerComponent "{511E9C6ADE70F786}" {
+   ActionContexts {
+    UserActionContext "{511E9C6ADE70F788}" {
+     Position PointInfo "{511E9C6ADE70F78D}" {
+      Offset 0 0.1 0
+     }
+     Radius 1
+    }
+   }
+  }
+ }
+}

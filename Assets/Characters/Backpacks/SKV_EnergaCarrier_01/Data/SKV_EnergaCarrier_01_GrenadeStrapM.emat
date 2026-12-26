@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{22239DC355140811}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_GrenadeStrapM_BCR.edds"
+ NMOMap "{5693E150438401CA}Assets/Characters/Backpacks/SKV_EnergaCarrier_01/Data/SKV_EnergaCarrier_01_GrenadeStrapM_NMO.edds"
+}
