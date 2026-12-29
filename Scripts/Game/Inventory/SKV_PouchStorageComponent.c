@@ -1,5 +1,6 @@
 //! Pouch that only takes, or never takes, items for one kind of magazine well.
 //! Used by the Rifle Grenadier webbing: the rifle grenades have a pouch of their own.
+//! Also used by the mortar pack: it carries far more than a field pack, so it takes nothing but mortar ammunition.
 class SKV_PouchStorageComponentClass : SCR_UniversalInventoryStorageComponentClass
 {
 }
@@ -12,6 +13,9 @@ class SKV_PouchStorageComponent : SCR_UniversalInventoryStorageComponent
 	[Attribute("", UIWidgets.EditBox, "Never takes items for this magazine well (class name).")]
 	protected string m_sNotMagazineWell;
 
+	[Attribute("", UIWidgets.EditBox, "Only takes items whose prefab file name contains this text. Empty: takes anything.")]
+	protected string m_sOnlyFilesWith;
+
 	protected static ref map<ResourceName, string> s_mPrefabWells = new map<ResourceName, string>();
 
 	//------------------------------------------------------------------------------------------------
@@ -21,6 +25,21 @@ class SKV_PouchStorageComponent : SCR_UniversalInventoryStorageComponent
 			return false;
 
 		return m_sNotMagazineWell.IsEmpty() || well != m_sNotMagazineWell;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool SKV_IsFileAllowed(ResourceName prefab)
+	{
+		return m_sOnlyFilesWith.IsEmpty() || FilePath.StripPath(prefab.GetPath()).Contains(m_sOnlyFilesWith);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool SKV_IsFileAllowed(IEntity item)
+	{
+		if (m_sOnlyFilesWith.IsEmpty())
+			return true;
+
+		return item && item.GetPrefabData() && SKV_IsFileAllowed(item.GetPrefabData().GetPrefabName());
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -62,7 +81,7 @@ class SKV_PouchStorageComponent : SCR_UniversalInventoryStorageComponent
 	//------------------------------------------------------------------------------------------------
 	override bool CanStoreItem(IEntity item, int slotID)
 	{
-		if (!SKV_IsWellAllowed(SKV_GetWell(item)))
+		if (!SKV_IsFileAllowed(item) || !SKV_IsWellAllowed(SKV_GetWell(item)))
 			return false;
 
 		return super.CanStoreItem(item, slotID);
@@ -71,7 +90,7 @@ class SKV_PouchStorageComponent : SCR_UniversalInventoryStorageComponent
 	//------------------------------------------------------------------------------------------------
 	override bool CanStoreResource(ResourceName resourceName, int slotID)
 	{
-		if (!SKV_IsWellAllowed(SKV_GetWell(resourceName)))
+		if (!SKV_IsFileAllowed(resourceName) || !SKV_IsWellAllowed(SKV_GetWell(resourceName)))
 			return false;
 
 		return super.CanStoreResource(resourceName, slotID);

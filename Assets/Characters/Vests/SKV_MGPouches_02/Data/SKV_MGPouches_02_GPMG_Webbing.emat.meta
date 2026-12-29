@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{188E88F9713A3013}Assets/Characters/Vests/SKV_MGPouches_02/Data/SKV_MGPouches_02_GPMG_Webbing.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

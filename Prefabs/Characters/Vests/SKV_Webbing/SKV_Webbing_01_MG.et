@@ -1,0 +1,27 @@
+GenericEntity : "{6EAD9EEE5705B68A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_base.et" {
+ ID "50D8C49B3558F152"
+ components {
+  ClothNodeStorageComponent "{ADF82BE4EC9E23DD}" {
+   Attributes SCR_ItemAttributeCollection "{E40F29E01B987D28}" {
+    ItemDisplayName UIInfo "{F50AE1536F438FEC}" {
+     Name "Oppakningssystem M/56 (Machine Gunner)"
+     Description "Skovmark army load-bearing webbing"
+    }
+   }
+   MaxCumulativeVolume 2200
+  }
+  BaseLoadoutClothComponent "{5312D798A71DFBB1}" {
+   Slots {
+    LoadoutSlotInfo MGPouches {
+     Prefab "{C36BC25DFA6EFA01}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_MGPouches_02.et"
+    }
+    LoadoutSlotInfo PistolPouch {
+     Prefab "{910B8E4BCDE79A02}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_PistolPouch_02.et"
+    }
+    LoadoutSlotInfo Canteen {
+     Prefab "{5E2C2FAC8ED58144}Prefabs/Characters/Vests/SKV_Webbing/Parts/SKV_Canteen_03.et"
+    }
+   }
+  }
+ }
+}

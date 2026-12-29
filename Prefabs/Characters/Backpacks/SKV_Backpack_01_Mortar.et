@@ -1,0 +1,16 @@
+GenericEntity : "{AC08574BE736D6D0}Prefabs/Characters/Backpacks/SKV_Backpack_01.et" {
+ ID "511E9C6ADE70F798"
+ components {
+  SKV_PouchStorageComponent "{5222CB03A40528FA}" {
+   Attributes SCR_ItemAttributeCollection "{5222CB039E9715D1}" {
+    ItemDisplayName UIInfo "{1C812ACC667E8D8F}" {
+     Name "Paksæk M/60 (Mortar Ammunition)"
+     Description "Field pack of the ammo bearer. Takes four 60 mm carriers or loose 60 mm rounds, nothing else."
+    }
+   }
+   MaxCumulativeVolume 8800
+   m_fMaxWeight 32
+   m_sOnlyFilesWith "60mm"
+  }
+ }
+}
