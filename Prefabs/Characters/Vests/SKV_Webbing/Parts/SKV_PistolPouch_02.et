@@ -26,5 +26,10 @@ GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et
    WornModel "{3EEFA32DD6DE3261}Assets/Characters/Vests/SKV_PistolPouch_02/SKV_PistolPouch_02.xob"
    ItemModel "{A7406532DEF9022F}Assets/Characters/Vests/SKV_PistolPouch_02/SKV_PistolPouch_02_item.xob"
   }
+  SKV_PistolHolsterComponent "{7D2E5B81C4A96F03}" {
+   m_vPosition 0.182 0.0555 -0.0258
+   m_vMuzzle -0.1045 -0.9899 -0.0953
+   m_vTop 0 -0.0959 0.9954
+  }
  }
 }
